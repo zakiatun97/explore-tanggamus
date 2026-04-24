@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Tanggamus - Nature Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="#" class="brand">TANGGAMUS<span>.</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#eksplor">Destinasi</a></li>
+                <li><a href="#kontak">Hubungi</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-v2">
+        <div class="hero-text">
+            <span class="badge">Edisi Alam 2026</span>
+            <h1>Temukan Keasrian <br> Alam <span>Tanggamus</span></h1>
+            <p>Portal digital untuk menjelajahi kekayaan wisata kabupaten Tanggamus yang belum terjamah.</p>
+            <div class="cta-group">
+                <a href="#eksplor" class="btn-primary">Mulai Cari</a>
+                <a href="#kontak" class="btn-secondary">Tentang Kami</a>
+            </div>
+        </div>
+        <div class="hero-visual"></div>
+    </header>
+
+    <main id="eksplor">
+        <!-- Area Pencarian & Filter -->
+        <section class="discovery-v2">
+            <div class="discovery-header">
+                <h2>Jelajahi Wisata</h2>
+                <div class="search-wrapper">
+                    <input type="text" id="searchBar" placeholder="Cari nama atau lokasi...">
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="all">Semua Destinasi</button>
+                <button class="filter-btn" data-category="Pantai">Pantai</button>
+                <button class="filter-btn" data-category="Air Terjun">Air Terjun</button>
+                <button class="filter-btn" data-category="Alam">Petualangan</button>
+            </div>
+        </section>
+
+        <!-- Grid Destinasi -->
+        <section class="grid-section">
+            <div id="wisataGrid" class="wisata-grid-v2"></div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="contact-v2">
+            <div class="contact-box">
+                <div class="contact-header">
+                    <h2>Kirim Pesan</h2>
+                    <p>Punya pertanyaan tentang destinasi di Tanggamus? Kami siap menjawab.</p>
+                </div>
+                <form id="contactForm" class="modern-form">
+                    <div class="input-row">
+                        <div class="field-wrapper">
+                            <label for="nama">Nama Lengkap</label>
+                            <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required>
+                        </div>
+                        <div class="field-wrapper">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" placeholder="budi@email.com" required>
+                        </div>
+                    </div>
+                    <div class="field-wrapper">
+                        <label for="pesan">Pesan Anda</label>
+                        <textarea id="pesan" rows="4" placeholder="Apa yang ingin Anda tanyakan?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Pesan Sekarang</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-v2">
+        <div class="footer-wrap">
+            <p>&copy; 2026 LKS Web Tech - Kabupaten Tanggamus.</p>
+            <div class="footer-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
